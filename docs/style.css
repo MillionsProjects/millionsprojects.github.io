@@ -22,6 +22,7 @@ header img {
     padding: 1em;
     box-shadow: 0 2px 4px 1px #fffefe;
     background-color: #151414;
+    justify-content: center;
 }
 
 .wrapper {
@@ -29,7 +30,9 @@ header img {
     margin: 0 auto;
 }
 
-
+.hide {
+    display: none;
+}
 
 .big-heading {
     font-size: 5rem;
@@ -107,4 +110,74 @@ a:hover {
 
 .unfinished2 {
     font-size: 2rem;
+}
+
+.update-box {
+    padding: 0 1em 2em;
+    box-shadow: 0 2px 4px 1px #fffefe;
+    background-color: #151414;
+    max-width: 300px;
+    min-width: fit-content;
+    min-height: fit-content;
+    max-height: fit-content;
+    margin: 10px;
+    overflow: wrap;
+    /* justify-content: start; */
+    overflow:auto;
+    overflow-wrap:normal;
+    font-size: 0.8rem;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+/* .box-on-the-side {
+    display: flex;
+    gap: .5em;
+} */
+
+.card-image {
+    max-block-size: 10em;
+    transition: 0.2s;
+}
+
+.card-image:hover {
+    max-block-size: 20em;
+
+}
+
+.deck {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.card-container {
+    display: flex;
+    justify-content: space-between;
+}
+.deck dt {
+    font-weight: bold;
+    font-size: 1.3rem
+}
+
+.open-heading {
+    padding: 20px 0px 0px 0px;
+    border-top: solid #fffefe 1px;
+}
+
+.TOC-format {
+    display: flex;
+}
+
+.update-lingo {
+    justify-content: left;
+}
+
+.TOC {
+    float: right;
+    margin: 10px 100px;
+    padding: 10px;
+    border: solid 1px #fffefe;
+}
+
+.update-font {
+    font-family: 'Courier New', Courier, monospace;
 }
